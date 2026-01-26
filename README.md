@@ -17,6 +17,6 @@ A plugin for RPG Maker MV game that moves the bottom message window to a preferr
 ## Usage
 Press the **F8** or **Fn** + **F8** to move the bottom message window. You can adjust its position by modifying this line in the **MoveBottomMessageWindow.js** file.
 ```js
-const TARGET_VALUE = 350;
+const TARGET_Y = 100;
 ```
-Change <code>350</code> to adjust the position.
+Change <code>100</code> to adjust the position.
